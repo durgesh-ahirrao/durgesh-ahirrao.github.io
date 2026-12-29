@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Durgesh Ahirrao</title>
+<meta name="description" content="Durgesh Ahirrao is a software developer in React, Next.js, JavaScript and TypeScript. See his projects, try the demos and get in touch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Durgesh Ahirrao, React and Next.js developer">
+<meta property="og:description" content="Durgesh Ahirrao is a software developer in React, Next.js, JavaScript and TypeScript. See his projects, try the demos and get in touch.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffd23f'/%3E%3Cpath d='M10 7h6a9 9 0 0 1 0 18h-6zm4.500 4.200v9.600H16a4.800 4.800 0 0 0 0-9.600z' fill='%2315203f'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Klee+One:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#15203f,#eef3ff);--soft:light-dark(#42506f,#b9c5e6);--paper:light-dark(#fff,#18224d);--sky:light-dark(#7ccbff,#0f1738);--sky2:light-dark(#d9f2ff,#33407f);--cloud:light-dark(#fff,#4a5796);--cloud2:light-dark(#c3e4fa,#3b4785);--hill:light-dark(#3f9f78,#16355a);--hill2:light-dark(#83c9a0,#234a74);--sun:light-dark(#ffd23f,#25357a);--red:light-dark(#d52b36,#ff8078);--onred:light-dark(#fff,#15203f);--line:light-dark(#15203f2e,#eef3ff33);--road:light-dark(#2b3658,#0a1028)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,48px)}p{margin:0;max-width:62ch}a{color:inherit}
+.in{max-width:1200px;margin:auto}.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 20px;border:2px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font:700 16px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--red);border-color:var(--red);color:var(--onred)}.btn:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#top{position:relative;height:320vh;background:var(--sky)}
+.stick{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:linear-gradient(var(--sky),var(--sky2) 80%);display:flex;flex-direction:column}
+.land{position:absolute;inset:auto 0 0;width:100%;height:62%}
+#rider{position:absolute;bottom:4px;left:0;width:74px;height:54px}
+nav{position:relative;display:flex;align-items:center;gap:4px clamp(12px,2.4vw,30px);padding:8px max(5vw,18px)}
+nav b{margin-right:auto;font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;font-size:17px;white-space:nowrap}
+.links{display:flex;gap:4px clamp(12px,2.4vw,30px)}#menu{display:none}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{position:relative;flex:1;width:100%;padding:0 max(5vw,18px) 72px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center;max-width:1360px;margin:auto}
+.hero h1{font-size:clamp(30px,3.9vw,52px);margin-bottom:18px}.hero p{max-width:40ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.dev{border:2px solid var(--ink);border-radius:10px;background:var(--paper);overflow:hidden;max-width:calc((100svh - 230px)*1.33);width:100%;margin-left:auto}
+#art{display:block;width:100%;height:auto;touch-action:pan-y;cursor:crosshair}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.steps button{border:0;border-right:1px solid var(--line);background:none;color:var(--ink);font:15px/1.35 "Zen Kaku Gothic New",system-ui,sans-serif;text-align:left;padding:10px 14px;min-height:48px;cursor:pointer}
+.steps button:last-child{border:0}.steps b{display:block;font-size:16px}.steps [aria-pressed=true]{background:var(--sun)}.steps button:focus-visible{outline-offset:-4px}
+.hero .note{font-size:14px;margin-top:8px!important;text-align:right;max-width:none!important}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);align-content:center;gap:16px;padding-bottom:64px}.hero h1{font-size:clamp(27px,5.6vw,42px);margin-bottom:10px}.hero p{max-width:56ch;font-size:16px;line-height:1.45}.acts{margin-top:12px}.dev{margin:auto;max-width:calc((100svh - 440px)*1.33);min-width:min(100%,280px)}.steps span{display:none}.steps button{text-align:center;padding:8px 4px}.note{text-align:center}}
+@media(max-width:480px){nav{gap:14px;z-index:2}#menu{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);color:var(--ink);font:700 16px "Zen Kaku Gothic New",system-ui,sans-serif;cursor:pointer}.links{display:none;position:absolute;right:max(5vw,18px);top:calc(100% - 2px);width:180px;flex-direction:column;gap:0;padding:6px 0;background:var(--paper);border:2px solid var(--ink);border-radius:8px}.links.open{display:flex}.links a{padding:0 18px;min-height:48px}nav b{font-size:15px}.acts{gap:8px}.acts .btn{padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){#top{height:auto}.stick{position:relative;height:auto;min-height:100svh}}
+</style>
+<header id="top"><div class="stick">
+<svg class="land" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<path fill="var(--cloud2)" d="M640 420c-20-70 20-110 70-112 4-60 60-96 116-78 22-62 108-82 156-36 50-34 122-8 130 52 60-4 104 40 100 96v78z"/>
+<path fill="var(--cloud)" d="M690 420c-16-54 22-88 66-86 10-52 62-76 108-56 28-54 104-60 138-14 50-20 104 12 106 62 50 0 86 40 80 94zM-20 420v-96c40-40 96-30 112 8 40-26 92-4 96 36 40-6 70 20 72 52z"/>
+<path fill="var(--hill2)" d="M0 350c120-60 210-50 320-8 70-60 170-74 270-10 90-50 200-44 290 2 110-60 220-50 320-6v92H0z"/>
+<path fill="var(--hill)" d="M0 388c180-46 330-34 520-14 220-30 440-32 680 4v42H0z"/><path fill="var(--road)" d="M0 408h1200v12H0z"/></svg>
+<svg id="rider" viewBox="0 0 74 54" aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-width="4"><circle cx="15" cy="40" r="10"/><circle cx="59" cy="40" r="10"/><path d="M15 40l14-13h18l12 13M47 27l-3-10h7" stroke-linecap="round" stroke-linejoin="round"/></g><path fill="var(--red)" d="M22 24h14l4-4h10l2 8-12 8H29z"/><path d="M29 23l3-12 13 8" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="7" r="6.500" fill="var(--red)"/></svg>
+<nav aria-label="Main"><b>Durgesh Ahirrao</b><div class="links" id="links"><a href="#work">Work</a><a href="#demo">Demos</a><a href="#skills">Skills</a><a href="#route">Ride</a></div><a href="#contact">Hire me</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button></nav>
+<div class="hero"><div><h1>I build websites from rough sketch to launch.</h1>
+<p>I’m a software developer working in React, Next.js and TypeScript. I build the interface, connect the data and get pages found.</p>
+<div class="acts"><a class="btn main" href="#contact">Hire me</a><a class="btn" href="#work">See my work</a><a class="btn" href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">LinkedIn</a></div></div>
+<div><div class="dev"><svg id="art" viewBox="0 0 640 440" role="img" aria-label="A property website shown as a pencil sketch, then a wireframe, then a finished page"></svg>
+<div class="steps"><button id="s0" aria-pressed="true"><b>Sketch</b><span>Agree what the page must do</span></button><button id="s1" aria-pressed="false"><b>Wireframe</b><span>Split it into reusable components</span></button><button id="s2" aria-pressed="false"><b>Shipped</b><span>Real data, speed, SEO, tracking</span></button></div></div>
+<p class="note">Scroll to build it, touch it to peek. Sample listing.</p></div></div>
+</div></header>
+
+<main>
+<style>
+#facts{background:var(--road);color:#fff;padding-block:30px 40px}
+#facts dl{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px clamp(20px,3.4vw,48px);max-width:1200px;margin:auto}#facts dt{color:#fff;font-weight:500}#facts dd{font:400 clamp(20px,2.2vw,27px)/1.2 "Dela Gothic One","Arial Black",sans-serif}#facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:6px}
+@media(max-width:860px){#facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="facts" class="band" aria-label="At a glance"><dl>
+<div><dt>Current job, on the Vi website for our client IBM</dt><dd>Dynpro India</dd></div>
+<div><dt>of professional React work, since July 2023</dt><dd>3+ years</dd></div>
+<div><dt>is what I use most, with JavaScript and TypeScript</dt><dd>React + Next.js</dd></div>
+<div><dt>built end to end, from the interface to the API integration</dt><dd>Payment page</dd></div></dl></section>
+
+<style>
+#work{background:var(--sun)}#work>.in>p{margin:14px 0 44px;font-size:18px}
+.file{position:relative;margin-top:62px;background:var(--paper);border-radius:0 10px 10px 10px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.tab{position:absolute;left:0;bottom:100%;background:var(--paper);border-radius:10px 10px 0 0;padding:8px 20px 2px;font-weight:700;font-size:15px}
+.txt{padding:clamp(22px,3.4vw,44px)}.file h3{font-size:clamp(22px,2.7vw,32px);margin-bottom:22px}
+dl{margin:0;display:grid;gap:14px}.did{margin:0;padding-left:20px;display:grid;gap:6px}dt{font-weight:700;color:var(--red)}dd{margin:0;max-width:60ch}
+.stack{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.pic{display:grid;place-items:center;padding:24px;background:var(--sky2);border-radius:0 10px 10px 0;margin:0}.pic svg{width:100%;max-width:420px;height:auto}
+.pic text{font:600 15px "Klee One",cursive;fill:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.two .file{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.two .pic{border-radius:0 10px 0 0;order:-1}.two .pic svg{max-height:210px}
+@media(max-width:760px){.file,.two{grid-template-columns:minmax(0,1fr)}.pic{border-radius:0 10px 0 0;order:-1}}
+</style>
+<section id="work" class="band"><div class="in"><h2>Case files</h2><p>Seven projects: what I worked on, what I built and where it ended up.</p>
+
+<article class="file"><span class="tab">Dynpro India, February 2026 to now</span><div class="txt"><h3>Building pages for the Vi website</h3><dl>
+<div><dt>Main work: the payment page</dt><dd>I build the payment page end to end: the complete user interface and its API integration. Customers use it to pay their bills and deposits.</dd></div>
+<div><dt>Recent work: the utilities section</dt><dd>I connect gas, water and DTH bill details, so customers can check what they owe before they pay.</dd></div>
+<div><dt>Also on this project</dt><dd><ul class="did">
+<li><b>Search:</b> moved page SEO out of the code and into the CMS, and added structured data for articles, FAQs and breadcrumbs.</li>
+<li><b>Recharge:</b> added a chatbot to the prepaid recharge journey.</li>
+<li><b>Speed:</b> built a proof of concept that lets pages read their content from the server instead of calling the CMS every time.</li></ul></dd></div>
+<div><dt>Where it stands</dt><dd>This is my current project, released regularly through testing to production.</dd></div></dl>
+<p class="stack">Next.js, React, JavaScript, Node.js, headless CMS, REST APIs, JSON-LD, CSS Modules</p></div>
+<figure class="pic"><svg viewBox="0 0 380 330" role="img" aria-label="Three overlapping web pages, one of them a payment page. An illustration, not the live site"><g stroke="var(--ink)" stroke-width="2.500"><path fill="var(--cloud2)" d="M110 16h230v180H110z"/><path fill="var(--sky)" d="M74 56h230v180H74z"/><path fill="var(--paper)" d="M36 98h230v180H36z"/><path d="M110 42h230M74 82h230M36 124h230"/></g><g fill="var(--ink)"><circle cx="50" cy="111" r="4"/><circle cx="63" cy="111" r="4"/><circle cx="76" cy="111" r="4"/><path d="M54 176h96v7H54zM54 194h70v7H54z"/></g><text x="124" y="35">other pages</text><text x="88" y="75">utilities</text><text x="54" y="156">payment page</text><path fill="var(--sun)" stroke="var(--ink)" stroke-width="2" d="M166 146h82v58h-82z"/><path fill="var(--ink)" d="M166 158h82v11h-82z"/><path fill="var(--red)" d="M54 226h194v32H54z"/><text x="151" y="248" text-anchor="middle" style="fill:var(--onred)">Pay</text><text x="190" y="314" text-anchor="middle">illustration, not the live site</text></svg></figure></article>
+
+<article class="file"><span class="tab">AIT Global, July 2023 to January 2026</span><div class="txt"><h3>A US property website that search engines can keep up with</h3><dl>
+<div><dt>The project</dt><dd>A property listing website for a client in the USA. It shows real-estate data that changes often, on pages built to load quickly and be found in search.</dd></div>
+<div><dt>What I did</dt><dd>Built responsive Next.js components, connected the listing data through REST APIs, and used server rendering or static generation depending on the page. I also wrote a Python script that generates the sitemap automatically.</dd></div>
+<div><dt>Where it ended up</dt><dd>My components went into production. Custom GA4 events, set up through Google Tag Manager, showed the team how people used the site and where they converted.</dd></div></dl>
+<p class="stack">Next.js, React, TypeScript, REST APIs, GA4, Google Tag Manager, Python</p></div>
+<figure class="pic"><svg viewBox="0 0 380 400" role="img" aria-label="Listing data flows through Next.js to the page, which feeds Google Analytics and the sitemap"><g fill="none" stroke="var(--ink)" stroke-width="2.500" stroke-linecap="round"><path d="M190 84v44m-7-9l7 9 7-9M190 190v44m-7-9l7 9 7-9M140 296l-44 40m3-11l-3 11 11-2M240 296l44 40m-3-11l3 11-11-2"/></g><g stroke="var(--ink)" stroke-width="2.500"><rect x="90" y="26" width="200" height="56" rx="6" fill="var(--paper)"/><rect x="90" y="132" width="200" height="56" rx="6" fill="var(--sun)"/><rect x="90" y="238" width="200" height="56" rx="6" fill="var(--paper)"/><rect x="12" y="340" width="166" height="50" rx="6" fill="var(--paper)"/><rect x="202" y="340" width="166" height="50" rx="6" fill="var(--paper)"/></g><g text-anchor="middle"><text x="190" y="59">Listing data (REST)</text><text x="190" y="165">Next.js: SSR or SSG</text><text x="190" y="271">Property page</text><text x="95" y="370">GA4 events</text><text x="285" y="370">Python sitemap</text></g></svg></figure></article>
+
+<article class="file"><span class="tab">V Kumar Solutions, January to July 2022</span><div class="txt"><h3>An internship project that became the official website</h3><dl>
+<div><dt>The project</dt><dd>The company website for V Kumar Solutions in Pune, which I built during my internship.</dd></div>
+<div><dt>What I did</dt><dd>Built the backend in Python and Django, and responsive pages with HTML, CSS and Bootstrap so the site works on phones and computers.</dd></div>
+<div><dt>Where it ended up</dt><dd>The company chose it as its official website.</dd></div></dl><p class="stack">Python, Django, HTML, CSS, Bootstrap</p></div>
+<figure class="pic"><svg viewBox="0 0 380 300" role="img" aria-label="A company website on a computer and a phone, with an official website rosette. An illustration"><g stroke="var(--ink)" stroke-width="2.500"><path fill="var(--paper)" d="M24 34h270v176H24z"/><path fill="var(--sun)" d="M24 34h270v26H24z"/><path fill="var(--ink)" d="M136 210h46v24h-46zM106 234h106v7H106z"/><path fill="var(--sky)" d="M42 76h234v56H42z"/><path fill="var(--sky2)" d="M42 146h70v46H42zM124 146h70v46h-70zM206 146h70v46h-70z"/></g><g fill="var(--ink)"><circle cx="38" cy="47" r="4"/><circle cx="51" cy="47" r="4"/><circle cx="64" cy="47" r="4"/><path d="M56 92h96v8H56zM56 108h64v7H56z"/></g><rect x="262" y="112" width="82" height="146" rx="12" fill="var(--ink)"/><rect x="268" y="120" width="70" height="130" rx="7" fill="var(--paper)"/><path fill="var(--sun)" d="M268 127a7 7 0 0 1 7-7h56a7 7 0 0 1 7 7v9h-70z"/><path fill="var(--sky)" d="M276 144h54v34h-54z"/><path fill="var(--sky2)" stroke="var(--ink)" stroke-width="1.500" d="M276 186h54v22h-54zM276 215h54v22h-54z"/><path fill="var(--red)" d="M302 58l-12 44 18-10 18 10-10-44z"/><circle cx="308" cy="42" r="27" fill="var(--red)"/><circle cx="308" cy="42" r="19" fill="var(--paper)"/><path d="M299 42l7 7 12-14" fill="none" stroke="var(--ink)" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/><text x="150" y="280" text-anchor="middle">official website, illustration</text></svg></figure></article>
+
+<article class="file"><span class="tab">Machine learning project</span><div class="txt"><h3>Spotting bad exercise form before it hurts someone</h3><dl>
+<div><dt>The problem</dt><dd>Exercising with poor posture causes injuries, and most people have no one watching.</dd></div>
+<div><dt>What I did</dt><dd>Built a Python application that estimates body posture in real time using machine learning.</dd></div>
+<div><dt>Where it ended up</dt><dd>It identified postures with 95% accuracy in our testing.</dd></div></dl><p class="stack">Python, machine learning</p></div>
+<figure class="pic"><svg viewBox="0 0 380 300" role="img" aria-label="A squatting figure with its joints marked and the knee angle measured"><path d="M30 270h320" stroke="var(--ink)" stroke-width="3"/><g fill="none" stroke="var(--ink)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M188 92l-52 82 88 8-16 80h30M184 104l84 14"/></g><circle cx="204" cy="56" r="25" fill="var(--ink)"/><path d="M190 179a34 34 0 0 0 28 36" fill="none" stroke="var(--red)" stroke-width="4"/><g fill="var(--sun)" stroke="var(--red)" stroke-width="4"><circle cx="186" cy="98" r="8"/><circle cx="136" cy="174" r="8"/><circle cx="224" cy="182" r="8"/><circle cx="208" cy="260" r="8"/><circle cx="268" cy="118" r="8"/></g><text x="244" y="190">knee angle</text><text x="64" y="162">hip</text></svg></figure></article>
+
+<div class="two">
+<article class="file"><span class="tab">NLP project</span><div class="txt"><h3>A chatbot that listens for how you feel</h3><dl>
+<div><dt>The problem</dt><dd>People looking for mental health information may not know what to search for.</dd></div>
+<div><dt>What I did</dt><dd>Built a chat interface that recognises the intent behind a message.</dd></div>
+<div><dt>Where it ended up</dt><dd>It suggests articles, blogs and videos that match the person’s emotions.</dd></div></dl><p class="stack">Python, NLP, machine learning, React, Flask</p></div>
+<figure class="pic"><svg viewBox="0 0 380 200" role="img" aria-label="Illustrated chat exchange"><path fill="var(--paper)" stroke="var(--ink)" stroke-width="2.500" d="M22 22h226v50H54l-18 16v-16H22z"/><path fill="var(--sun)" stroke="var(--ink)" stroke-width="2.500" d="M112 112h246v50h-14v16l-18-16H112z"/><text x="40" y="53">I can’t switch off at night</text><text x="128" y="143">Here’s a read on winding down</text></svg></figure></article>
+<article class="file"><span class="tab">Full-stack project</span><div class="txt"><h3>One place for stock, orders and the numbers</h3><dl>
+<div><dt>The problem</dt><dd>Tracking stock and orders separately slows a business down.</dd></div>
+<div><dt>What I did</dt><dd>Developed a responsive inventory system with a Django backend and React frontend.</dd></div>
+<div><dt>Where it ended up</dt><dd>Inventory tracking, order management and overall statistics sit together in one website.</dd></div></dl><p class="stack">Python, Django, React, Bootstrap</p></div>
+<figure class="pic"><svg viewBox="0 0 380 200" role="img" aria-label="Shelves stacked with boxes"><g stroke="var(--ink)" stroke-width="3"><path d="M40 10v184M340 10v184M40 96h300M40 184h300"/><g fill="var(--sun)"><path d="M58 46h58v48H58zM60 128h72v54H60zM250 116h70v66h-70z"/></g><g fill="var(--paper)"><path d="M126 58h44v36h-44zM264 34h56v60h-56z"/></g><path fill="var(--red)" d="M146 142h46v40h-46z"/></g><path d="M82 46v14h12V46M90 128v16h12v-16M279 116v18h12v-18" fill="var(--ink)"/><text x="192" y="80">low!</text></svg></figure></article>
+</div>
+<article class="file"><span class="tab">Python project</span><div class="txt"><h3>Charting how COVID-19 spreads</h3><dl>
+<div><dt>The problem</dt><dd>Raw case counts are hard to read as a trend.</dd></div>
+<div><dt>What I did</dt><dd>Used Python to compare several machine learning algorithms, including polynomial regression, on confirmed cases and deaths.</dd></div>
+<div><dt>Where it ended up</dt><dd>A website that presents the analysis and its predictions.</dd></div></dl><p class="stack">Python, machine learning</p></div>
+<figure class="pic"><svg viewBox="0 0 380 240" role="img" aria-label="Illustration of points with a fitted curve"><path d="M40 20v190h320" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M50 200C150 194 210 160 250 100S310 40 350 34" fill="none" stroke="var(--red)" stroke-width="5"/><g fill="var(--ink)"><circle cx="76" cy="192" r="6"/><circle cx="118" cy="196" r="6"/><circle cx="160" cy="174" r="6"/><circle cx="204" cy="158" r="6"/><circle cx="236" cy="112" r="6"/><circle cx="276" cy="78" r="6"/><circle cx="318" cy="36" r="6"/></g><text x="70" y="50">fitted curve, illustration</text></svg></figure></article>
+</div></section>
+
+<style>
+#demo{background:var(--road);color:#fff}#demo>.in>p{margin-top:14px;font-size:18px}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);grid-template-areas:"pick shop" "log shop";grid-template-rows:auto 1fr;gap:28px clamp(28px,6vw,88px);margin-top:26px}
+#pick{grid-area:pick;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#pick legend{font-weight:700;font-size:18px;padding:0;margin-bottom:12px}
+#pick label{position:relative;display:block;padding:12px 14px;border:2px solid #ffffff59;border-radius:6px;cursor:pointer;line-height:1.35}#pick label:hover{border-color:#fff}
+#pick input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}#pick b{display:block}#pick small{font-size:15px}
+#pick label:has(:checked){background:#ffd23f;border-color:#ffd23f;color:#15203f}#pick label:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
+#pick i{font-style:normal;font-weight:700;font-size:14px;float:right}
+#log{grid-area:log}#log h3{font-size:20px;margin-bottom:12px}#log ol{margin:0;padding-left:22px;display:grid;gap:8px;min-height:120px;align-content:start}#log a{font-weight:700}
+#shop{grid-area:shop;align-self:start;background:var(--paper);color:var(--ink);border-radius:12px;overflow:hidden}
+.due{background:#ffd23f;color:#15203f;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;line-height:1.35}.due strong{font:400 32px/1.1 "Dela Gothic One","Arial Black",sans-serif}
+.pad{padding:20px 22px 22px;min-height:436px;display:flex;flex-direction:column;gap:14px}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:10px}.how button{min-height:46px;border:2px solid var(--line);border-radius:6px;background:none;color:var(--ink);font:700 16px "Zen Kaku Gothic New",system-ui,sans-serif;cursor:pointer}.how [aria-pressed=true]{border-color:var(--ink);background:var(--sky2)}
+.card{border-radius:10px;padding:16px 18px;background:linear-gradient(120deg,#1d4fa8,#2a7fd0);color:#fff;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;line-height:1.3}
+.card>div{display:flex;justify-content:space-between;gap:10px}.card span{padding:3px 6px;margin:-3px -6px;border-radius:4px}.card .num{font-size:clamp(18px,5.4vw,23px);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}.card .bad{background:#fff;color:#b3131f;outline:3px solid #ff5a64}
+.chip{width:38px;height:28px;border-radius:5px;background:linear-gradient(#ffe08a,#d9a93a)}
+#out{min-height:92px;line-height:1.45}#out p{max-width:none}#out b{display:block}#out.err b{color:var(--red)}
+#out .btn{min-height:44px;margin:8px 8px 0 0;padding:6px 14px}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:10px}.bar::after{content:"";display:block;width:40%;height:100%;background:var(--red);animation:go 1.1s infinite ease-in-out alternate}@keyframes go{to{transform:translateX(150%)}}
+#pay{margin-top:auto;justify-content:center;font-size:18px;touch-action:manipulation}#pay[aria-disabled=true]{background:var(--soft);border-color:var(--soft);color:var(--paper)}
+#done h3{font-size:28px}#done svg{width:76px}#done dl{gap:0}#done dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--line)}#done dt{color:var(--soft);font-weight:500}#done dd{font-weight:700;text-align:right}#done .btn{margin-top:auto;justify-content:center}
+#shop [hidden]{display:none}#demo .fine{font-size:15px;margin-top:28px}
+@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr);grid-template-areas:"pick" "shop" "log";grid-template-rows:none}#shop{width:100%;max-width:470px;justify-self:center}}
+@media(max-width:480px){#pick small{display:none}#pick label{padding:11px 12px}#pick i{float:none;display:block}}
+</style>
+<style>
+#demo h3{font-size:clamp(22px,2.6vw,30px)}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 34px}
+.tabs button{min-height:48px;padding:8px 20px;border:2px solid #ffffff80;border-radius:6px;background:none;color:#fff;font:700 17px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;cursor:pointer}.tabs button:hover{border-color:#fff}.tabs [aria-selected=true]{background:#ffd23f;border-color:#ffd23f;color:#15203f}
+#demo :focus-visible{outline-color:#fff}#demo #shop :focus-visible,#find :focus-visible{outline-color:var(--red)}
+.panel>p{margin-top:10px;font-size:17px}.panel[hidden]{display:none}
+#find{margin-top:26px;background:var(--paper);color:var(--ink);border-radius:12px;display:grid;grid-template-columns:270px minmax(0,1fr);overflow:hidden}
+.filters{background:var(--sky2);padding:24px;display:flex;flex-direction:column;gap:20px}.filters b{display:block;margin-bottom:8px}
+.filters input[type=range]{width:100%;height:32px;accent-color:var(--red);margin:0}.beds{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.beds button{min-height:44px;border:2px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font:700 16px "Zen Kaku Gothic New",system-ui,sans-serif;cursor:pointer;padding:0}.beds [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.filters label.ck{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:700;cursor:pointer}.ck input{width:22px;height:22px;accent-color:var(--red)}
+.filters select{width:100%;min-height:46px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);color:var(--ink);font:16px "Zen Kaku Gothic New",system-ui,sans-serif;padding:0 10px}
+.res{padding:24px;min-height:500px}.res>p{font-weight:700;margin-bottom:16px}#homes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}#homes svg{display:block;width:100%;height:auto;border-radius:6px}#homes b{display:block;margin-top:6px;line-height:1.3}#homes span{font-size:15px;line-height:1.35;display:block}#homes .none{grid-column:1/-1}#homes .none .btn{margin-top:14px}
+#lanes{margin-top:26px;display:grid;gap:14px}.lane{background:var(--paper);color:var(--ink);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:104px minmax(0,1fr) 76px;gap:6px 20px;align-items:center}
+.lane h4{margin:0;font-size:18px}.lane p{font-size:15px;line-height:1.4;max-width:none}.lane>svg{width:104px;height:auto;grid-row:span 2}.lane strong{font:400 24px/1 "Dela Gothic One","Arial Black",sans-serif;text-align:right;grid-row:span 2;font-variant-numeric:tabular-nums}
+.segs{display:flex;height:34px;margin-top:8px;font-size:13px;font-weight:700;line-height:34px;white-space:nowrap}.segs i{font-style:normal;overflow:hidden;padding-left:7px;border-right:2px solid var(--paper)}.lane .pg{transition:opacity .25s}
+.runs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}#demo .runs .btn:not(.main){color:#fff;border-color:#ffffff80}
+@media(max-width:860px){#find{grid-template-columns:minmax(0,1fr)}#homes{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.res{min-height:0}}
+@media(max-width:560px){.tabs{display:grid}.lane{grid-template-columns:minmax(0,1fr) auto;padding:14px 16px}.lane>svg{display:none}.lane>div:last-child{grid-column:1/-1}.lane strong{grid-row:auto;font-size:20px}.res,.filters{padding:18px 16px}.segs{font-size:0}}
+</style>
+<section id="demo" class="band"><div class="in"><h2>Try the kind of work I do</h2><p>Three small demos I made for this site, inspired by my projects. Everything runs on this page with sample data.</p>
+<div class="tabs" role="tablist" aria-label="Demos"><button role="tab" id="tab-find" aria-controls="p-find" aria-selected="true">Property search</button><button role="tab" id="tab-race" aria-controls="p-race" aria-selected="false" tabindex="-1">Page speed race</button><button role="tab" id="tab-pay" aria-controls="p-pay" aria-selected="false" tabindex="-1">Payment recovery</button></div>
+
+<div class="panel" id="p-find" role="tabpanel" aria-labelledby="tab-find"><h3>Find a home without waiting</h3><p>Results change as you move the filters. If nothing fits, it suggests the closest match.</p>
+<div id="find"><div class="filters"><div><label for="max"><b>Up to <span id="maxv"></span></b></label><input type="range" id="max" min="200" max="700" step="10" value="500"></div>
+<div><b id="bl">Bedrooms</b><div class="beds" id="beds" role="group" aria-labelledby="bl"></div></div><label class="ck"><input type="checkbox" id="garden">Must have a garden</label><div><label for="sort"><b>Sort by</b></label><select id="sort"><option value="low">Lowest price</option><option value="high">Highest price</option><option value="beds">Most bedrooms</option></select></div></div>
+<div class="res"><p id="count" role="status"></p><div id="homes"></div></div></div></div>
+
+<div class="panel" id="p-race" role="tabpanel" aria-labelledby="tab-race" hidden><h3>Same page, built three ways</h3><p>Choosing where a page is built is one of the biggest speed decisions in Next.js. Bars stop when the visitor can read the page.</p>
+<div id="lanes"></div><div class="runs"><button class="btn main" id="go">Run the race</button><button class="btn" id="net" aria-pressed="false">Use a slow phone</button></div><p style="font-size:15px;margin-top:16px">Example timings that show the idea, not measurements.</p></div>
+
+<div class="panel" id="p-pay" role="tabpanel" aria-labelledby="tab-pay" hidden><h3>Break the payment page</h3><p>Payment is one feature of my current project. Choose what goes wrong, press Pay, and see how the page should respond.</p>
+<div class="lab"><fieldset id="pick"><legend>What should go wrong?</legend></fieldset>
+<div id="shop"><div class="due"><span><b>Weekend ride pass</b><br>Sample order</span><strong>₹299</strong></div>
+<div class="pad" id="form"><div class="how" role="group" aria-label="Payment method"><button id="mcard" aria-pressed="true">Card</button><button id="mupi" aria-pressed="false">UPI</button></div>
+<div class="card" id="face"></div><div id="out" role="status"></div><button class="btn main" id="pay">Pay ₹299</button></div>
+<div class="pad" id="done" hidden><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="36" fill="#ffd23f"/><path d="M22 39l11 11 21-23" fill="none" stroke="#15203f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 id="paid" tabindex="-1">Payment complete</h3><dl id="rcpt"></dl><button class="btn" id="again">Break it another way</button></div></div>
+<div id="log"><h3>What the page did</h3><ol id="steps" aria-live="polite"></ol><p id="score"></p></div></div>
+<p class="fine">This is an original demo. The card is a test card, there is nothing to type, and no real payment is made.</p></div></div></section>
+
+<style>
+#skills h2+p{margin-top:14px;font-size:18px}
+.core{list-style:none;margin:36px 0 44px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--sun);border-radius:8px}
+.core li{padding:26px clamp(14px,2vw,28px);font:400 clamp(19px,2.3vw,29px)/1.15 "Dela Gothic One","Arial Black",sans-serif;border-left:2px solid var(--paper)}.core li:first-child{border:0}
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(24px,4vw,52px)}
+.kinds div{border-top:2px solid var(--ink);padding-top:14px}.kinds h3{font:700 19px/1.3 "Zen Kaku Gothic New",system-ui,sans-serif;margin-bottom:12px}
+.kinds ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.kinds li{background:var(--sky2);border-radius:5px;padding:5px 12px;font-size:16px;font-weight:500;line-height:1.45}
+@media(max-width:860px){.kinds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.core{grid-template-columns:repeat(2,minmax(0,1fr))}.core li{padding:18px 16px}.core li:nth-child(3){border-left:0}.core li:nth-child(n+3){border-top:2px solid var(--paper)}.kinds{grid-template-columns:minmax(0,1fr);gap:26px}}
+</style>
+<section id="skills" class="band"><div class="in"><h2>Skills</h2><p>Frontend is my daily work, and I know enough backend to build the whole thing when a project needs it. I speak English, Hindi and Marathi.</p>
+<ul class="core" aria-label="Main skills"><li>React</li><li>Next.js</li><li>JavaScript</li><li>TypeScript</li></ul>
+<div class="kinds">
+<div><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>CSS Modules</li><li>Bootstrap</li><li>Responsive design</li><li>Reusable components</li></ul></div>
+<div><h3>Rendering and performance</h3><ul><li>Server-side rendering (SSR)</li><li>Static generation (SSG)</li><li>Performance optimisation</li></ul></div>
+<div><h3>SEO</h3><ul><li>Technical SEO</li><li>JSON-LD structured data</li><li>XML sitemaps</li></ul></div>
+<div><h3>Backend and APIs</h3><ul><li>REST API integration</li><li>Payment flows</li><li>Node.js</li></ul></div>
+<div><h3>CMS and databases</h3><ul><li>Liferay (headless CMS)</li><li>MySQL</li><li>PostgreSQL</li></ul></div>
+<div><h3>Python</h3><ul><li>Django</li><li>Flask</li><li>Automation scripts</li><li>Machine learning (basic)</li><li>NLP (basic)</li></ul></div>
+<div><h3>Analytics</h3><ul><li>Google Analytics 4</li><li>Google Tag Manager</li><li>Custom event tracking</li></ul></div>
+<div><h3>AI tools</h3><ul><li>Claude</li><li>ChatGPT</li><li>GitHub Copilot</li><li>Cursor</li></ul></div>
+<div><h3>Tools and process</h3><ul><li>Git</li><li>Jenkins</li><li>Agile</li><li>SIT and UAT releases</li></ul></div>
+</div></div></section>
+
+<style>
+#route{background:linear-gradient(var(--sky2),var(--sky));padding-bottom:0;--gr:light-dark(#1f6d50,#16355a)}#route h2+p{margin-top:14px;font-size:18px}
+.keys{display:flex;gap:10px;margin-top:20px}.keys .btn{touch-action:none;user-select:none;-webkit-user-select:none;background:var(--paper)}.keys .btn.main{background:var(--red)}
+#ride{position:relative;margin:10px calc(-1*max(5vw,18px)) 0;height:500px;overflow:hidden}
+#far{position:absolute;left:0;bottom:30px;width:calc(100% + 900px);height:260px}
+#world{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}#world::-webkit-scrollbar{display:none}#world:focus-visible{outline-offset:-5px}
+#stops{list-style:none;margin:0;padding:0;display:flex;height:100%;width:max-content}
+#stops li{position:relative;isolation:isolate;width:clamp(310px,42vw,540px);height:100%;flex:none}
+#stops li>svg{position:absolute;bottom:34px;right:6%;width:min(48%,230px);height:auto}
+.sign{position:absolute;left:26px;top:26px;width:min(300px,84%);background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:14px 18px;line-height:1.4}.sign::after{content:"";position:absolute;left:34px;top:100%;width:8px;height:340px;background:var(--ink);z-index:-1}
+.sign time,.sign strong{display:block;font:400 19px/1.25 "Dela Gothic One","Arial Black",sans-serif;margin-bottom:4px}.sign b{display:block}.on .sign{background:#ffd23f;color:#15203f;border-color:#15203f}.sign .btn{margin-top:10px;min-height:44px}
+.road{position:absolute;inset:auto 0 0;height:34px;background:var(--road)}.road::after{content:"";position:absolute;inset:15px 0 auto;height:4px;background:repeating-linear-gradient(90deg,#fff 0 34px,#0000 34px 68px);background-position-x:var(--x,0)}
+#bike{position:absolute;bottom:17px;left:0;width:150px;height:auto;pointer-events:none}
+.ground{background:var(--gr);margin:0 calc(-1*max(5vw,18px));padding:0 max(5vw,18px) 44px;color:#fff}.ground p{padding-top:34px;font-size:18px;max-width:68ch}
+@media(max-width:560px){#ride{height:470px}#bike{width:122px}}
+</style>
+<section id="route" class="band"><div class="in"><h2>Ride through my career</h2><p>Hold a button to ride, use the left and right arrow keys, or swipe.</p>
+<div class="keys"><button class="btn" id="back">Back</button><button class="btn main" id="fwd">Ride on</button></div></div>
+<div id="ride"><svg id="far" viewBox="0 0 2100 260" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--cloud)" d="M180 90c8-34 50-40 70-20 24-40 90-30 100 12 30-4 50 16 50 38H160c-6-14 4-28 20-30zM1180 60c8-34 50-40 70-20 24-40 90-30 100 12 30-4 50 16 50 38h-240c-6-14 4-28 20-30z"/><path fill="var(--hill2)" d="M0 260V160c160-90 300-90 460-10 150-110 330-110 480 0 140-70 300-80 440 10 160-100 340-100 480-10 90-50 160-50 240-20v130z"/><path fill="var(--hill)" d="M0 260v-50c260-60 520-50 780-10 300-60 600-50 880 0 160-30 300-30 440-10v70z"/></svg>
+<div id="world" tabindex="0" role="region" aria-label="Career timeline. Use the left and right arrow keys."><ol id="stops">
+<li><div class="sign"><time>July 2019</time><b>Diploma in Computer Engineering</b>Government Polytechnic, Dhule</div></li>
+<li><div class="sign"><time>Jan to July 2022</time><b>Intern, V Kumar Solutions</b>Built the company’s official website in Django, Pune</div></li>
+<li><div class="sign"><time>July 2022</time><b>B.Tech in Information Technology</b>SVKM’s Institute of Technology, Dhule</div></li>
+<li><div class="sign"><time>July 2023 to Jan 2026</time><b>React Developer, AIT Global</b>Property listing website, Pune</div></li>
+<li><div class="sign"><time>Feb 2026 to now</time><b>Software Developer, Dynpro India</b>Vi website, for our client IBM</div></li>
+<li><div class="sign"><strong>Next stop: your team?</strong>There’s room on this road.<br><a class="btn main" href="#contact">Hire me</a></div></li></ol></div>
+<div class="road" id="road"></div><svg id="bike" viewBox="0 0 150 104" aria-hidden="true"></svg></div>
+<div class="ground"><div class="in"><p>On weekends I’m usually on my bike, trying a road I haven’t ridden. I also watch a lot of anime, mostly for the storytelling and the visuals. That’s why this site opens with a drawing that tells a story.</p></div></div></section></main>
+
+<style>
+#contact{background:var(--red);color:var(--onred)}#contact .btn{border-color:currentColor;color:inherit}#contact .btn.main{background:var(--onred);color:var(--red);border-color:var(--onred)}
+#contact :focus-visible,#contact .btn:focus-visible{outline-color:var(--onred)}
+#mail{display:block;font:400 clamp(19px,4.6vw,46px)/1.2 "Dela Gothic One","Arial Black",sans-serif;margin:26px 0 8px;overflow-wrap:anywhere}
+#contact p{font-size:18px;margin-top:14px}footer{padding:22px max(5vw,18px);font-size:15px;color:var(--soft)}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section id="contact" class="band"><div class="in"><h2>Tell me what you’re building</h2><p>Hiring for a frontend role, or need a website built? Send a few lines about it.</p>
+<span id="mail">dahirrao580@gmail.com</span>
+<div class="acts"><a class="btn main" href="mailto:dahirrao580@gmail.com?subject=A%20project%20for%20you">I have a project</a><a class="btn" href="mailto:dahirrao580@gmail.com?subject=A%20frontend%20role">I’m hiring</a><button class="btn" id="copy" aria-live="polite">Copy email</button><a class="btn" href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">Message me on LinkedIn</a></div></div></section>
+<footer><div class="in"><span>Durgesh Ahirrao, React and Next.js developer</span><a href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">LinkedIn</a><a href="#top">Back to the sketch</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),art=$('art'),top_=$('top'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// hand-drawn lines: every stroke is drawn twice with a small repeatable wobble
+let seed=7;const j=a=>((seed=(seed*16807)%2147483647)/2147483647-.5)*a;
+const ln=(a,b,c,d)=>[0,1].map(()=>`M${a+j(5)} ${b+j(5)}Q${(a+c)/2+j(7)} ${(b+d)/2+j(7)} ${c+j(5)} ${d+j(5)}`).join('');
+const box=(x,y,w,h)=>ln(x,y,x+w,y)+ln(x+w,y,x+w,y+h)+ln(x+w,y+h,x,y+h)+ln(x,y+h,x,y);
+const cards=[20,224,428],P=[20,62,400,226],S=[436,62,184,226];
+const hand=(x,y,t,s=19)=>`<text x="${x}" y="${y}" font-family="Klee One,cursive" font-weight="600" font-size="${s}" fill="var(--ink)">${t}</text>`;
+const sans=(x,y,t,s=15,w=700,f='var(--ink)',e='')=>`<text x="${x}" y="${y}" font-family="Zen Kaku Gothic New,sans-serif" font-weight="${w}" font-size="${s}" fill="${f}" ${e}>${t}</text>`;
+const sketch=()=>`<rect width="640" height="440" fill="var(--paper)"/><path d="${Array.from({length:31},(_,i)=>`M${i*20+20} 0V440`).join('')}${Array.from({length:21},(_,i)=>`M0 ${i*20+20}H640`).join('')}" stroke="var(--line)" stroke-width=".6"/>
+<path fill="none" stroke="var(--ink)" stroke-width="1.700" stroke-linecap="round" d="${ln(14,48,626,48)+box(...P)+box(...S)+cards.map(x=>box(x,304,192,120)+ln(x+6,372,x+186,372)).join('')
++ln(24,250,416,240)+box(150,166,150,78)+ln(136,168,222,108)+ln(222,108,316,168)+box(210,196,30,48)+box(166,184,28,24)+box(256,184,28,24)+box(80,196,9,46)+box(58,140,54,56)+box(448,226,160,42)+ln(450,130,600,130)+ln(450,156,590,156)+ln(450,182,560,182)
++cards.map(x=>ln(x+60,346,x+96,320)+ln(x+96,320,x+132,346)+box(x+68,346,56,24)).join('')}"/>
+${hand(24,34,'logo')}${hand(456,34,'search goes here')}${hand(300,92,'big photo!')}${hand(454,104,'price + facts')}${hand(476,254,'book visit')}${cards.map((x,i)=>hand(x+20,404,['similar homes','new this week','near a school'][i],18)).join('')}`;
+const wb=(x,y,w,h,t)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(--sky2)" stroke="var(--ink)" stroke-width="1.500" stroke-dasharray="6 4"/><path d="M${x} ${y}l${w} ${h}M${x+w} ${y}l${-w} ${h}" stroke="var(--line)"/><rect x="${x+w/2-t.length*4.9-8}" y="${y+h/2-14}" width="${t.length*9.8+16}" height="28" fill="var(--paper)"/>${sans(x+w/2,y+h/2+5,t.replace(/</g,'&lt;'),16,700,'var(--ink)','text-anchor="middle"')}`;
+const wire=()=>`<rect width="640" height="440" fill="var(--paper)"/>${wb(20,10,190,36,'<Logo />')}${wb(330,10,290,36,'<Search />')}${wb(...P,'<Photo />')}${wb(436,62,184,150,'<Facts />')}${wb(436,226,184,62,'<BookVisit />')}${cards.map(x=>wb(x,304,192,120,'<HomeCard />')).join('')}`;
+const home=(x,y,w,h,roof,wall,id)=>{const q=h<100?.34:w/400,g=y+h;return`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/></clipPath><g clip-path="url(#${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(--sky)"/><g transform="translate(${x+(w-400*q)/2} ${g-226*q}) scale(${q})">
+<path fill="var(--cloud)" d="M206 226c-10-50 14-78 44-78 4-40 44-60 76-40 26-24 68-10 70 26h230v92z"/><path fill="var(--hill2)" d="M-100 226v-60c60-56 120-60 190-10 80-30 160-20 330 12v58z"/><path fill="var(--hill)" d="M-100 226v-34c140-26 280-22 620-4v38z"/>
+<path fill="${wall}" d="M136 106h150v90H136z"/><path fill="#15203f33" d="M136 106h150v14H136zM240 106h46v90h-46z"/><path fill="${roof}" d="M118 112l88-62 98 62z"/><path fill="#15203f33" d="M206 50l98 62h-64z"/><path fill="#15203f" d="M192 144h30v52h-30z"/><path fill="#ffe27a" d="M150 132h28v26h-28zM246 132h28v26h-28z"/><path stroke="#15203f" stroke-width="2" d="M164 132v26M150 145h28M260 132v26M246 145h28"/>
+<path fill="#7a4a35" d="M62 140h9v58h-9z"/><circle cx="66" cy="124" r="33" fill="var(--hill)"/><circle cx="56" cy="114" r="14" fill="var(--hill2)"/><path fill="#e9e2d0" d="M192 196h30l34 30h-96z"/></g></g>`};
+self.drawHome=home;
+const done=()=>`<rect width="640" height="440" fill="var(--paper)"/><path fill="var(--red)" d="M20 28l13-13 13 13v13H20z"/>${sans(56,35,'Hillside Homes',18)}<rect x="330" y="11" width="290" height="34" rx="17" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.500"/>${sans(348,34,'Homes near the valley',15,500,'var(--soft)')}<circle cx="600" cy="27" r="6" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M604 32l5 5" stroke="var(--ink)" stroke-width="2"/>
+${home(...P,'#d52b36','#fff6e6','hA')}${sans(436,84,'Valley View House',18)}${sans(436,122,'$420,000',28)}${['3 bedrooms','2 bathrooms','Garden and garage'].map((t,i)=>sans(436,152+i*24,t,16,500)).join('')}<rect x="436" y="240" width="184" height="48" rx="6" fill="var(--red)"/>${sans(528,270,'Book a visit',17,700,'var(--onred)','text-anchor="middle"')}
+${[['Lake Cottage','$310,000','#2d5fb8','#fff'],['Orchard Row','$365,000','#c06a1c','#ffe9c9'],['Ridge House','$505,000','#3a4468','#f7dfe0']].map((c,i)=>home(cards[i],304,192,76,c[2],c[3],'h'+i)+sans(cards[i],400,c[0],16)+sans(cards[i],420,c[1],15,500,'var(--soft)')).join('')}`;
+art.innerHTML=`<defs><clipPath id="cw"><rect id="rw" width="0" height="440"/></clipPath><clipPath id="cd"><rect id="rd" width="0" height="440"/><circle id="lens" cx="236" cy="172" r="84"/></clipPath></defs>${sketch()}<g clip-path="url(#cw)">${wire()}</g><g clip-path="url(#cd)">${done()}</g><circle id="ring" cx="236" cy="172" r="84" fill="none" stroke="var(--red)" stroke-width="4"/><path id="edge" stroke="var(--red)" stroke-width="4" d="M0 0V440" visibility="hidden"/>`;
+const cl=v=>Math.max(0,Math.min(1,v));
+function paint(p){const a=cl((p-.06)/.38),b=cl((p-.54)/.36),s=b>.5?2:a>.5?1:0,m=b>0?b:a;
+$('rw').setAttribute('width',a*640);$('rd').setAttribute('width',b*640);
+$('edge').setAttribute('transform',`translate(${m*640} 0)`);$('edge').setAttribute('visibility',m>0&&m<1?'visible':'hidden');$('ring').setAttribute('visibility',b>=1?'hidden':'visible');
+[0,1,2].forEach(i=>$('s'+i).setAttribute('aria-pressed',i===s));
+$('rider').style.transform=`translateX(${(.04+p*.88)*(innerWidth-74)}px)`}
+let busy=0;const span=()=>top_.offsetHeight-innerHeight;
+const read=()=>{busy=0;paint(cl(scrollY/span()))};
+if(still)paint(0);else{addEventListener('scroll',()=>{if(!busy)busy=requestAnimationFrame(read)},{passive:true});addEventListener('resize',read);read()}
+[0,.49,.95].forEach((p,i)=>$('s'+i).onclick=()=>still?paint(p):scrollTo({top:p*span(),behavior:'smooth'}));
+art.addEventListener('pointermove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*640,y=(e.clientY-r.top)/r.height*440;for(const i of['lens','ring']){$(i).setAttribute('cx',x);$(i).setAttribute('cy',y)}});
+$('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText('dahirrao580@gmail.com');b.textContent='Email copied'}catch{getSelection().selectAllChildren($('mail'));b.textContent='Email selected, now copy it'}setTimeout(()=>b.textContent='Copy email',2500)};
+}
+</script>
+<script>
+{ // Break my payment page: a small state machine. Nothing leaves the browser.
+const $=i=>document.getElementById(i),GOOD='4111 1111 1111 1111';
+const faults=[['ok','Nothing','Let it work normally'],['num','Wrong card number','One digit is off'],['exp','Expired card','Its date has passed'],['no','Bank says no','The card is declined'],['slow','Slow network','The reply takes ages'],['drop','Connection drops','Right in the middle'],['tap','Impatient tapping','Press Pay again and again']];
+const tried=new Set();
+let s,run=0; // run changes on every reset, so replies from an old attempt are ignored
+const wait=ms=>{const mine=run;return new Promise(r=>setTimeout(()=>mine===run&&r(),ms))};
+const validNumber=n=>[...n.replace(/\D/g,'')].reverse().reduce((t,d,i)=>{d=+d;if(i%2)d=d>4?d*2-9:d*2;return t+d},0)%10===0; // Luhn check
+const inDate=e=>{const[m,y]=e.split('/').map(Number);return new Date(2000+y,m,1)>new Date()};
+const later=()=>{const d=new Date();return String(d.getMonth()+1).padStart(2,'0')+'/'+String(d.getFullYear()%100+3)};
+const log=t=>{const li=document.createElement('li');li.textContent=t;$('steps').append(li)};
+function say(title,text,kind='',acts=[]){const o=$('out');o.className=kind;o.innerHTML=(title?`<p><b>${title}</b>${text}</p>`:`<p>${text}</p>`)+(kind==='busy'?'<div class="bar"></div>':'');
+  for(const[label,fn]of acts){const b=document.createElement('button');b.className='btn';b.textContent=label;b.onclick=fn;o.append(b)}}
+function face(bad=''){$('mcard').setAttribute('aria-pressed',s.how==='card');$('mupi').setAttribute('aria-pressed',s.how==='upi');
+  $('face').innerHTML=s.how==='card'?`<div><b>Test card</b><i class="chip"></i></div><div><span class="num ${bad==='num'?'bad':''}">${s.num}</span></div><div><span>Demo Rider</span><span class="${bad==='exp'?'bad':''}">Expires ${s.exp}</span></div>`:'<div><b>Test UPI</b></div><div><span class="num">rider@demo</span></div><div><span>You approve this in your UPI app</span></div>'}
+function lock(on,label){$('pay').setAttribute('aria-disabled',on);$('pay').textContent=label;s.busy=on}
+function start(f){run++;s={f,how:'card',num:f==='num'?'4111 1111 1111 1112':GOOD,exp:f==='exp'?'03/24':later(),busy:false,extra:0};
+  $('form').hidden=false;$('done').hidden=true;$('steps').innerHTML='';face();lock(false,'Pay ₹299');
+  say('',f==='tap'?'Press Pay, then keep pressing it.':'Ready when you are. Press Pay.');log('Waiting for you to press Pay.')}
+function method(h){if(s.busy)return;s.how=h;face();lock(false,'Pay ₹299');say('',h==='upi'?'Your order is still here. Press Pay to use UPI.':'Press Pay to use your card.')}
+function repair(){s.num=GOOD;s.exp=later();face();say('Card updated','Your order is unchanged. Press Pay again.');log('Kept your order and let you fix only the part that was wrong.');$('pay').focus({preventScroll:true})}
+function paid(){s.at=Date.now();tried.add(s.f);s.busy=false;$('form').hidden=true;$('done').hidden=false;
+  $('rcpt').innerHTML=[['Amount','₹299'],['Paid with',s.how==='card'?'Test card ending 1111':'Test UPI'],['Times charged','Once'],...(s.extra?[['Extra presses ignored',s.extra]]:[])].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  score();$('paid').focus({preventScroll:true})}
+async function pay(){
+  if(s.busy){s.extra++;if(s.extra===1)log('Ignored your extra press, because a payment was already running.');return}
+  $('steps').innerHTML='';
+  if(s.how==='card'&&!validNumber(s.num)){tried.add(s.f);score();face('num');log('Checked the number on the page, before contacting the bank.');log('Marked the exact part to fix, in words and not only in colour.');return say('This card number isn’t right','Check the last digit. You haven’t been charged.','err',[['Correct the number',repair]])}
+  if(s.how==='card'&&!inDate(s.exp)){tried.add(s.f);score();face('exp');log('Compared the expiry date with today, before contacting the bank.');log('Pointed at the date, so you don’t recheck everything else.');return say('This card has expired','Use a card that is still in date. You haven’t been charged.','err',[['Use another card',repair]])}
+  s.extra=0;lock(true,'Paying…');log('Locked the Pay button and gave this payment one ID.');
+  say('Processing your payment',s.how==='upi'?'Approve the request in your UPI app.':'This usually takes a few seconds.','busy');
+  if(s.f==='slow'){await wait(1800);say('Still working','Your bank is slow to reply. Keep this page open, there’s no need to press Pay again.','busy');log('Noticed the delay and said so, instead of leaving you with a silent spinner.');await wait(3200);log('Waited for the real answer before showing a result.');return paid()}
+  if(s.f==='tap'){say('Processing your payment','Go on, press it again.','busy');await wait(4000);log('Sent one payment, however many times you pressed.');return paid()}
+  if(s.f==='drop'){await wait(1500);tried.add('drop');score();lock(true,'Checking payment…');say('Your connection dropped','We’re checking whether the payment went through. Please don’t pay again yet.','busy');log('Did not say “failed”, because at this moment nobody knows.');await wait(3000);log('Reconnected and asked about the same payment ID instead of starting a new payment.');log('Found that it had gone through, so you pay once.');return paid()}
+  await wait(1300);
+  if(s.f==='no'&&s.how==='card'){tried.add('no');score();lock(false,'Try this card again');log('Got a clear “no” from the bank, so it was safe to unlock the page.');log('Kept your order and offered another way to pay.');return say('Your bank declined this card','You haven’t been charged. You can use another method.','err',[['Pay by UPI instead',()=>{method('upi');$('pay').focus({preventScroll:true})}]])}
+  log('Got a clear “yes” from the bank and showed a receipt.');paid()}
+function score(){const n=[...tried].filter(f=>f!=='ok').length;for(const[f]of faults)if(tried.has(f))$('t-'+f).textContent='Tried';
+  $('score').innerHTML=n===6?'<b>You tried all six and it’s still standing.</b> <a href="#contact">Want one like it?</a>':n?`You’ve tried ${n} of 6 ways to break it.`:'';$('score').style.marginTop='16px'}
+$('pick').insertAdjacentHTML('beforeend',faults.map(([f,a,b],i)=>`<label${i?'':' style="grid-column:1/-1"'}><input type="radio" name="fault" id="f-${f}" value="${f}"${f==='no'?' checked':''}><i id="t-${f}"></i><b>${a}</b><small>${b}</small></label>`).join(''));
+$('pick').onchange=e=>start(e.target.value);
+$('mcard').onclick=()=>method('card');$('mupi').onclick=()=>method('upi');$('pay').onclick=pay;
+$('again').onclick=()=>{if(Date.now()-s.at<900)return; // a leftover quick tap on Pay
+  const next=faults.find(([f])=>f!=='ok'&&!tried.has(f))||faults[0];$('f-'+next[0]).checked=true;start(next[0]);$('f-'+next[0]).focus({preventScroll:true})};
+start('no');
+}
+</script>
+<script>
+{ // Phone menu
+const b=document.getElementById('menu'),l=document.getElementById('links');
+const set=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'};
+b.onclick=()=>set(!l.classList.contains('open'));l.onclick=()=>set(false);
+document.addEventListener('click',e=>{if(!e.target.closest('nav'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus()}});
+}
+{ // Tabs
+const tabs=[...document.querySelectorAll('.tabs button')];
+const show=t=>{for(const b of tabs){const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on}};
+tabs.forEach((b,i)=>{b.onclick=()=>show(b);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=tabs[(i+d+tabs.length)%tabs.length];show(n);n.focus()}}});
+}
+{ // Property search
+const $=i=>document.getElementById(i),money=k=>'$'+k+',000';
+const list=[['Valley View House',420,3,1,'#d52b36','#fff6e6'],['Lake Cottage',310,2,1,'#2d5fb8','#fff'],['Orchard Row',365,3,0,'#c06a1c','#ffe9c9'],['Ridge House',505,4,1,'#3a4468','#f7dfe0'],['Station Loft',275,2,0,'#7b3f61','#fbe3ef'],['Mill House',480,4,0,'#2f7a72','#eef6df'],['Hilltop Villa',640,5,1,'#a32a4a','#fff1d6'],['Garden Terrace',345,3,1,'#4a6fb5','#fdf3d0']].map(([name,price,beds,garden,roof,wall],i)=>({name,price,beds,garden,roof,wall,i}));
+let min=0;
+$('beds').innerHTML=[0,2,3,4].map(n=>`<button id="b${n}" data-n="${n}" aria-pressed="${!n}">${n?n+'+':'Any'}</button>`).join('');
+const card=h=>`<div><svg viewBox="0 0 200 120" aria-hidden="true">${drawHome(0,0,200,120,h.roof,h.wall,'f'+h.i)}</svg><b>${money(h.price)}</b><span>${h.name}</span><span>${h.beds} bedrooms${h.garden?', garden':''}</span></div>`;
+function draw(){const max=+$('max').value,g=$('garden').checked;$('maxv').textContent=money(max);
+  const order={low:(a,b)=>a.price-b.price,high:(a,b)=>b.price-a.price,beds:(a,b)=>b.beds-a.beds||a.price-b.price}[$('sort').value];
+  const hit=list.filter(h=>h.price<=max&&h.beds>=min&&(!g||h.garden)).sort(order);
+  $('count').textContent=hit.length?`${hit.length} ${hit.length===1?'home fits':'homes fit'}`:'No homes fit all of that';
+  if(hit.length){$('homes').innerHTML=hit.map(card).join('');return}
+  const near=list.filter(h=>h.beds>=min&&(!g||h.garden)).sort((a,b)=>a.price-b.price)[0];
+  $('homes').innerHTML=`<div class="none"><p>The closest is ${near.name} at ${money(near.price)}, which is ${money(near.price-max)} over your limit.</p><button class="btn" id="raise">Raise my limit to ${money(near.price)}</button></div>`;
+  $('raise').onclick=()=>{$('max').value=near.price;if(+$('max').value<near.price)$('max').value=near.price+5;draw();$('max').focus()}}
+$('max').oninput=$('garden').onchange=$('sort').onchange=draw;
+$('beds').onclick=e=>{const b=e.target.closest('button');if(!b)return;min=+b.dataset.n;for(const x of $('beds').children)x.setAttribute('aria-pressed',x===b);draw()};
+draw();
+}
+{ // Page speed race: example step lengths in seconds
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const C={wait:'#9fd8fb',code:'#ffd23f',data:'#ff9f8f',page:'#7fd0a6'};
+const lanes=[['Built in the browser','Good behind a login, where search engines never go.',[['Empty page',.2,'wait'],['Download code',1.2,'code'],['Fetch data',.8,'data'],['Draw',.2,'page']]],['Built on the server','Good for a property page whose price may have just changed.',[['Server builds it',.6,'data'],['Send page',.3,'page']]],['Built ahead of time','Good for pages that rarely change, such as an area guide.',[['Send page',.4,'page']]]];
+let slow=false,run=0;const k=()=>slow?2.5:1,total=l=>l[2].reduce((t,s)=>t+s[1],0);
+$('lanes').innerHTML=lanes.map((l,i)=>`<div class="lane"><svg viewBox="0 0 104 76" aria-hidden="true"><rect x="1.500" y="1.500" width="101" height="73" rx="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/><g class="pg" id="pg${i}"><path fill="var(--sky)" d="M10 14h84v32H10z"/><path fill="var(--red)" d="M36 32l16-13 16 13z"/><path fill="#fff6e6" d="M40 32h24v14H40z"/><path fill="var(--ink)" d="M10 53h50v5H10zM10 62h34v5H10z"/></g></svg><div><h4>${l[0]}</h4><p>${l[1]}</p></div><strong id="tm${i}"></strong><div><div class="segs" id="sg${i}">${l[2].map(s=>`<i style="width:${s[1]/2.4*100}%;background:${C[s[2]]};color:#15203f">${s[1]>=.3?s[0]:''}</i>`).join('')}</div></div></div>`).join('');
+const at=t=>lanes.forEach((l,i)=>{const T=total(l)*k(),d=Math.min(t,T);$('tm'+i).textContent=d.toFixed(1)+'s';$('pg'+i).style.opacity=t>=T?1:0;$('sg'+i).style.clipPath=`inset(0 ${100-d/(2.4*k())*100}% 0 0)`});
+function race(){const mine=++run;if(still)return at(99);const t0=performance.now();const step=n=>{if(mine!==run)return;const t=(n-t0)/1000;at(Math.max(0,t));if(t<2.4*k()+.1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+$('go').onclick=race;$('net').onclick=()=>{slow=!slow;$('net').setAttribute('aria-pressed',slow);$('net').textContent=slow?'Use a fast phone':'Use a slow phone';race()};at(99);
+}
+{ // Career ride: a normal sideways scroller with a motorbike on top
+const $=i=>document.getElementById(i),w=$('world'),li=[...document.querySelectorAll('#stops li')],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ink='var(--ink)',win=(xs,ys,W=16,H=18)=>xs.flatMap(x=>ys.map(y=>`<path fill="#ffe27a" d="M${x} ${y}h${W}v${H}h${-W}z"/>`)).join('');
+const place=[
+ `<path fill="#f2d8b0" d="M10 60h210v110H10z"/><path fill="#c98b5a" d="M85 34h60v136H85z"/><path fill="#a8452f" d="M0 60h85V46H0zM145 60h85V46h-85zM75 36l40-30 40 30z"/>${win([24,54,160,190],[76,112])}<path fill="#5b3422" d="M102 126h26v44h-26z"/><circle cx="115" cy="66" r="14" fill="#fff"/><path d="M115 58v8h6" stroke="#15203f" stroke-width="3" fill="none"/>`,
+ `<path fill="#4a6fb5" d="M30 40h170v130H30z"/><path fill="#355391" d="M150 40h50v130h-50z"/><path fill="#ffd23f" d="M44 96l10-18h110l10 18z"/><path fill="#d8efff" d="M52 104h56v44H52z"/><path fill="#15203f" d="M120 104h28v66h-28z"/><path fill="#fff" d="M52 52h96v16H52z"/>${win([160,178],[60,96],12,20)}`,
+ `<path fill="#f7efe0" d="M14 74h202v96H14z"/><path fill="#d52b36" d="M4 76l111-54 111 54z"/><path fill="#d8cbb2" d="M32 78h14v92H32zM70 78h14v92H70zM146 78h14v92h-14zM184 78h14v92h-14z"/><path fill="#5b3422" d="M98 112h34v58H98z"/><path fill="#15203f" d="M115 34l30 12-30 12-30-12zM98 53v10c10 7 24 7 34 0V53l-17 7z"/>`,
+ [['#d52b36','#fff6e6',0,0],['#2d5fb8','#fff',76,14],['#c06a1c','#ffe9c9',152,4]].map(([r,c,x,y])=>`<path fill="${c}" d="M${x+8} ${104-y}h58v${66+y}h-58z"/><path fill="${r}" d="M${x} ${106-y}l37-34 37 34z"/><path fill="#ffe27a" d="M${x+16} ${116-y}h16v16h-16z"/><path fill="#15203f" d="M${x+42} ${132-y}h16v${38+y}h-16z"/>`).join(''),
+ `<path fill="#2a7fd0" d="M66 0h74v170H66z"/><path fill="#1d4fa8" d="M140 0h32v170h-32z"/><path fill="#6f86c9" d="M14 66h52v104H14zM172 84h46v86h-46z"/>${win([76,97,118],[14,40,66,92,118],13,16)}${win([24,44,182,200],[96,124],11,14)}<path fill="#15203f" d="M92 146h24v24H92z"/>`,
+ `<path stroke="${ink}" stroke-width="6" d="M60 170V24" stroke-linecap="round"/><path fill="#fff" stroke="${ink}" stroke-width="3" d="M63 26h88v56H63z"/><path fill="#15203f" d="M63 26h22v14H63zM107 26h22v14h-22zM85 40h22v14H85zM129 40h22v14h-22zM63 54h22v14H63zM107 54h22v14h-22zM85 68h22v14H85zM129 68h22v14h-22z"/>`];
+li.forEach((l,i)=>l.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 230 170" aria-hidden="true">${place[i]}</svg>`));
+const wheel=(x,i)=>`<g id="wh${i}" style="transform-origin:${x}px 78px"><circle cx="${x}" cy="78" r="21" fill="var(--sky2)" stroke="${ink}" stroke-width="7"/><path d="M${x-19} 78h38M${x} 59v38" stroke="${ink}" stroke-width="2.500"/></g>`;
+$('bike').innerHTML=`<g id="bk" style="transform-origin:75px 50px">${wheel(28,0)}${wheel(122,1)}<g fill="none" stroke="${ink}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 78l30-14h28l14-22M122 78l-20-42h-10"/><path d="M52 82h-34" stroke="var(--soft)" stroke-width="7"/></g><path fill="var(--soft)" d="M56 60h30v20H60z"/><path fill="var(--red)" d="M22 52c12-6 24-6 34-4 8-10 28-14 44-4l6 12c-14 8-34 10-48 8z"/><path fill="${ink}" d="M26 50c10-5 22-5 32-3l-4 6H26z"/><path d="M50 46l14 14-4 18h10" fill="none" stroke="#2d5fb8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 44l12-24" stroke="#ffd23f" stroke-width="17" stroke-linecap="round"/><path d="M64 22l12 14 18-1" fill="none" stroke="#ffd23f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="69" cy="10" r="10" fill="var(--red)"/><path fill="#15203f" d="M70 5h9v8h-9z"/></g>`;
+let pos=0,v=0,dir=0,face=1,last=0,raf=0;const end=()=>w.scrollWidth-w.clientWidth;
+function paint(){const s=w.scrollLeft,B=$('bike').clientWidth,x=14+s/Math.max(1,end())*(w.clientWidth-B-28),at=s+x;
+ if(Math.abs(s-last)>.5)face=s>last?1:-1;last=s;$('bike').style.transform=`translateX(${x}px)`;$('bk').style.transform=`scaleX(${face})`;
+ for(const i of[0,1])$('wh'+i).style.transform=`rotate(${at*2.4*face}deg)`;$('far').style.transform=`translateX(${-s*.25}px)`;$('road').style.setProperty('--x',-s%68+'px');
+ const mid=at+B/2;li.forEach(l=>l.classList.toggle('on',mid>=l.offsetLeft&&mid<l.offsetLeft+l.offsetWidth))}
+function tick(){v+=(dir*9-v)*.09;pos=Math.max(0,Math.min(end(),pos+v));w.scrollLeft=pos;raf=dir||Math.abs(v)>.15?requestAnimationFrame(tick):0}
+const drive=d=>{dir=d;if(d&&!raf){pos=w.scrollLeft;v=0;raf=requestAnimationFrame(tick)}};
+const hop=d=>w.scrollBy({left:d*end()/(li.length-1),behavior:still?'auto':'smooth'});
+w.addEventListener('scroll',paint,{passive:true});addEventListener('resize',paint);
+w.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();if(still){if(!e.repeat)hop(d)}else drive(d)};w.onkeyup=w.onblur=()=>drive(0);
+for(const[i,d]of[['back',-1],['fwd',1]]){const b=$(i);let t=0;b.onpointerdown=e=>{t=Date.now();if(!still)drive(d);b.setPointerCapture?.(e.pointerId)};
+ b.onpointerup=b.onpointercancel=()=>drive(0);b.oncontextmenu=e=>e.preventDefault();
+ b.onclick=e=>{if(still||e.detail===0||Date.now()-t<220){v=0;dir=0;cancelAnimationFrame(raf);raf=0;hop(d)}}}
+paint();
+}
+</script></body></html>
