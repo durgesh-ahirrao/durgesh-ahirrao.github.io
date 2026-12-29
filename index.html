@@ -31,7 +31,7 @@ nav{position:relative;display:flex;align-items:center;gap:4px clamp(12px,2.4vw,3
 nav b{margin-right:auto;font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;font-size:17px;white-space:nowrap}
 .links{display:flex;gap:4px clamp(12px,2.4vw,30px)}#menu{display:none}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .hero{position:relative;flex:1;width:100%;padding:0 max(5vw,18px) 72px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center;max-width:1360px;margin:auto}
-.hero h1{font-size:clamp(30px,3.9vw,52px);margin-bottom:18px}.hero p{max-width:40ch}
+.hero h1{font-size:clamp(30px,3.9vw,52px);margin-bottom:18px}.hero p{max-width:40ch}.hero .btn{padding-inline:17px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .dev{border:2px solid var(--ink);border-radius:10px;background:var(--paper);overflow:hidden;max-width:calc((100svh - 230px)*1.33);width:100%;margin-left:auto}
 #art{display:block;width:100%;height:auto;touch-action:pan-y;cursor:crosshair}
@@ -40,7 +40,7 @@ nav b{margin-right:auto;font-family:"Dela Gothic One","Arial Black",sans-serif;f
 .steps button:last-child{border:0}.steps b{display:block;font-size:16px}.steps [aria-pressed=true]{background:var(--sun)}.steps button:focus-visible{outline-offset:-4px}
 .hero .note{font-size:14px;margin-top:8px!important;text-align:right;max-width:none!important}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);align-content:center;gap:16px;padding-bottom:64px}.hero h1{font-size:clamp(27px,5.6vw,42px);margin-bottom:10px}.hero p{max-width:56ch;font-size:16px;line-height:1.45}.acts{margin-top:12px}.dev{margin:auto;max-width:calc((100svh - 440px)*1.33);min-width:min(100%,280px)}.steps span{display:none}.steps button{text-align:center;padding:8px 4px}.note{text-align:center}}
-@media(max-width:480px){nav{gap:14px;z-index:2}#menu{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);color:var(--ink);font:700 16px "Zen Kaku Gothic New",system-ui,sans-serif;cursor:pointer}.links{display:none;position:absolute;right:max(5vw,18px);top:calc(100% - 2px);width:180px;flex-direction:column;gap:0;padding:6px 0;background:var(--paper);border:2px solid var(--ink);border-radius:8px}.links.open{display:flex}.links a{padding:0 18px;min-height:48px}nav b{font-size:15px}.acts{gap:8px}.acts .btn{padding:8px 12px}}
+@media(max-width:480px){nav{gap:14px;z-index:2}#menu{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);color:var(--ink);font:700 16px "Zen Kaku Gothic New",system-ui,sans-serif;cursor:pointer}.links{display:none;position:absolute;right:max(5vw,18px);top:calc(100% - 2px);width:180px;flex-direction:column;gap:0;padding:6px 0;background:var(--paper);border:2px solid var(--ink);border-radius:8px}.links.open{display:flex}.links a{padding:0 18px;min-height:48px}nav b{font-size:15px}.see{display:none}.acts{gap:8px}.acts .btn{padding:8px 12px}}
 @media(prefers-reduced-motion:reduce){#top{height:auto}.stick{position:relative;height:auto;min-height:100svh}}
 </style>
 <header id="top"><div class="stick">
@@ -53,7 +53,7 @@ nav b{margin-right:auto;font-family:"Dela Gothic One","Arial Black",sans-serif;f
 <nav aria-label="Main"><b>Durgesh Ahirrao</b><div class="links" id="links"><a href="#work">Work</a><a href="#demo">Demos</a><a href="#skills">Skills</a><a href="#route">Ride</a></div><a href="#contact">Hire me</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button></nav>
 <div class="hero"><div><h1>I build websites from rough sketch to launch.</h1>
 <p>I’m a software developer working in React, Next.js and TypeScript. I build the interface, connect the data and get pages found.</p>
-<div class="acts"><a class="btn main" href="#contact">Hire me</a><a class="btn" href="#work">See my work</a><a class="btn" href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">LinkedIn</a></div></div>
+<div class="acts"><a class="btn main" href="#contact">Hire me</a><a class="btn see" href="#work">See my work</a><a class="btn" href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">LinkedIn</a><a class="btn" href="https://github.com/durgesh-ahirrao" target="_blank" rel="me noopener">GitHub</a></div></div>
 <div><div class="dev"><svg id="art" viewBox="0 0 640 440" role="img" aria-label="A property website shown as a pencil sketch, then a wireframe, then a finished page"></svg>
 <div class="steps"><button id="s0" aria-pressed="true"><b>Sketch</b><span>Agree what the page must do</span></button><button id="s1" aria-pressed="false"><b>Wireframe</b><span>Split it into reusable components</span></button><button id="s2" aria-pressed="false"><b>Shipped</b><span>Real data, speed, SEO, tracking</span></button></div></div>
 <p class="note">Scroll to build it, touch it to peek. Sample listing.</p></div></div>
@@ -259,8 +259,8 @@ dl{margin:0;display:grid;gap:14px}.did{margin:0;padding-left:20px;display:grid;g
 </style>
 <section id="contact" class="band"><div class="in"><h2>Tell me what you’re building</h2><p>Hiring for a frontend role, or need a website built? Send a few lines about it.</p>
 <span id="mail">dahirrao580@gmail.com</span>
-<div class="acts"><a class="btn main" href="mailto:dahirrao580@gmail.com?subject=A%20project%20for%20you">I have a project</a><a class="btn" href="mailto:dahirrao580@gmail.com?subject=A%20frontend%20role">I’m hiring</a><button class="btn" id="copy" aria-live="polite">Copy email</button><a class="btn" href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">Message me on LinkedIn</a></div></div></section>
-<footer><div class="in"><span>Durgesh Ahirrao, React and Next.js developer</span><a href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">LinkedIn</a><a href="#top">Back to the sketch</a></div></footer>
+<div class="acts"><a class="btn main" href="mailto:dahirrao580@gmail.com?subject=A%20project%20for%20you">I have a project</a><a class="btn" href="mailto:dahirrao580@gmail.com?subject=A%20frontend%20role">I’m hiring</a><button class="btn" id="copy" aria-live="polite">Copy email</button><a class="btn" href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">Message me on LinkedIn</a><a class="btn" href="https://github.com/durgesh-ahirrao" target="_blank" rel="me noopener">GitHub</a></div></div></section>
+<footer><div class="in"><span>Durgesh Ahirrao, React and Next.js developer</span><a href="https://www.linkedin.com/in/durgesh-ahirrao7/" target="_blank" rel="me noopener">LinkedIn</a><a href="https://github.com/durgesh-ahirrao" target="_blank" rel="me noopener">GitHub</a><a href="#top">Back to the sketch</a></div></footer>
 
 <script>
 {
